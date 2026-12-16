@@ -1,0 +1,31 @@
+﻿título,género,calificación,clásica,Apreciación
+El Padrino,Drama,9.2,True,Excelente
+Pulp Fiction,Crimen,8.9,True,Excelente
+Forrest Gump,Drama,8.8,True,Excelente
+Matrix,Ciencia ficción,8.7,False,Excelente
+Inception,Ciencia ficción,8.8,False,Excelente
+Interestelar,Ciencia ficción,8.6,False,Excelente
+Toy Story,Animación,8.3,False,Buena
+El Rey León,Animación,8.5,True,Buena
+Shrek,Animación,7.9,False,Buena
+Coco,Animación,8.4,False,Buena
+Titanic,Romance,7.9,False,Buena
+Casablanca,Romance,8.5,True,Buena
+La La Land,Romance,8.0,False,Buena
+Scary Movie,Comedia,5.5,False,Regular
+Supercool,Comedia,6.7,False,Regular
+Qué pasó ayer,Comedia,7.7,False,Buena
+Norbit,Comedia,2.0,False,Pésima
+Gigli,Romance,2.5,False,Pésima
+Plan 9 del espacio exterior,Ciencia ficción,4.0,True,Mala
+Batman y Robin,Acción,3.7,False,Mala
+Duro de matar,Acción,8.2,True,Buena
+Mad Max: Furia en el camino,Acción,8.1,False,Buena
+Rápido y furioso,Acción,6.8,False,Regular
+Transformers,Acción,5.2,False,Regular
+El Resplandor,Terror,8.4,True,Buena
+Actividad Paranormal,Terror,6.3,False,Regular
+It,Terror,7.3,False,Buena
+Cats,Musical,2.8,False,Pésima
+Mamma Mia,Musical,6.5,False,Regular
+El Gran Showman,Musical,7.5,False,Buena
