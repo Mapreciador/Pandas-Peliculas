@@ -1,12 +1,14 @@
 import unicodedata
+from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
-ARCHIVO_ENTRADA = "peliculas.csv"
-ARCHIVO_SALIDA = "peliculas_resultado.csv"
+CARPETA = Path(__file__).resolve().parent
+ARCHIVO_ENTRADA = CARPETA / "peliculas.csv"
+ARCHIVO_SALIDA = CARPETA / "peliculas_resultado.csv"
 ANIO_CLASICA = 1995
 
 
@@ -60,7 +62,7 @@ ax.set_ylabel("Calificación promedio")
 ax.set_ylim(0, 10)
 plt.xticks(rotation=45, ha="right")
 plt.tight_layout()
-plt.savefig("generosCalificaciones.png", dpi=150)
+plt.savefig(CARPETA / "generosCalificaciones.png", dpi=150)
 plt.close()
 
 cantidad = resultado["género"].value_counts()
@@ -70,7 +72,7 @@ ax.set_xlabel("Género")
 ax.set_ylabel("Cantidad de películas")
 plt.xticks(rotation=45, ha="right")
 plt.tight_layout()
-plt.savefig("generosCantidad.png", dpi=150)
+plt.savefig(CARPETA / "generosCantidad.png", dpi=150)
 plt.close()
 
 print("Gráficas generadas: generosCalificaciones.png, generosCantidad.png")
